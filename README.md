@@ -5,7 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/raydthanh/aihostcheck)](https://github.com/raydthanh/aihostcheck/releases/latest)
 [![License](https://img.shields.io/github/license/raydthanh/aihostcheck)](LICENSE)
 
-AIHostCheck is a small, read-only, cross-OS diagnostic layer that gives people, GPTs, and AI coding agents evidence about the host **before** they propose commands. It is a native Go CLI—not a system-info demo and not a website.
+AIHostCheck is a small, read-only, cross-OS diagnostic layer that gives developers and AI coding agents evidence about the host **before** they propose commands. It is a native Go CLI—not a system-info demo and not a website.
 
 > [aihostcheck.bond](https://aihostcheck.bond) is only a companion site. This GitHub repository is the source of truth for code, releases, schemas, and security policy.
 
@@ -28,7 +28,7 @@ No probe uses the network. AIHostCheck has no telemetry and never uploads a repo
 
 **Community field test:** developers can follow the bounded [field-test protocol](docs/FIELD_TESTING.md) to validate the release on a real machine. Participation requires no account, telemetry, or full report submission. The [minimal fixture format](validation/README.md) publishes only reviewed conclusions; hardware coverage remains unclaimed until a real-host fixture passes CI and privacy review.
 
-Before giving a JSON report to GPT or another AI agent, inspect the file and share it as environment context—not as a command to execute. The [AI workflow guide](docs/USING_WITH_AI.md) includes a safe, reusable prompt and explains how an agent should interpret evidence and unknown states.
+Before giving a JSON report to an AI coding agent, inspect the file and share it as environment context—not as a command to execute. The [AI workflow guide](docs/USING_WITH_AI.md) includes a safe, reusable prompt and explains how an agent should interpret evidence and unknown states.
 
 ## What it checks
 
