@@ -5,7 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/raydthanh/aihostcheck)](https://github.com/raydthanh/aihostcheck/releases/latest)
 [![License](https://img.shields.io/github/license/raydthanh/aihostcheck)](LICENSE)
 
-AIHostCheck is a small, read-only, cross-OS diagnostic layer that gives developers and AI coding agents evidence about the host **before** they propose commands. It is a native Go CLI—not a system-info demo and not a website.
+AIHostCheck is a small, read-only, cross-OS diagnostic layer that gives developers and AI coding agents (including Grok and CLI agents) evidence about the host **before** they propose commands. It is a native Go CLI—not a system-info demo and not a website.
 
 > [aihostcheck.bond](https://aihostcheck.bond) is only a companion site. This GitHub repository is the source of truth for code, releases, schemas, and security policy.
 
